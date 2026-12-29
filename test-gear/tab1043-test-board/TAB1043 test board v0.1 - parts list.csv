@@ -1,0 +1,45 @@
+Qty,Value / function,Footprint,Suggested part,Fit,References
+1,"ZIF socket, 16 pin 0.3 in",Socket:DIP_Socket-16_W4.3_W5.08_W7.62_W10.16_W10.9_3M_216-3340-00-0602J,3M Textool 216-3340-00-0602J,fit,U1
+1,Quad buffer op amp,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,TI OPA4192IDR,fit,U2
+4,DIP switch 8 way (gain),Button_Switch_THT:SW_DIP_SPSTx08_Slide_9.78x22.5mm_W7.62mm_P2.54mm,"8-way slide DIP switch, 0.3 in (for example CTS 206-8)",fit,SWA1 SWB1 SWC1 SWD1
+2,DIP switch 6 way (bias),Button_Switch_THT:SW_DIP_SPSTx06_Slide_9.78x17.42mm_W7.62mm_P2.54mm,"6-way slide DIP switch, 0.3 in (for example CTS 206-6)",fit,SW1 SW2
+4,DIP switch 5 way (load),Button_Switch_THT:SW_DIP_SPSTx05_Slide_9.78x14.88mm_W7.62mm_P2.54mm,"5-way slide DIP switch, 0.3 in (for example CTS 206-5)",fit,SWA2 SWB2 SWC2 SWD2
+12,DPDT slide switch,Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight,C&K JS202011CQN,fit,SW5 SW6 SW7 SW8 SWA3 SWA4 SWB3 SWB4 SWC3 SWC4 SWD3 SWD4
+6,"BNC socket, vertical",Connector_Coaxial:BNC_TEConnectivity_1478204_Vertical,TE Connectivity 1-1478204-0,fit,J9 J10 J11 J12 J13 J14
+1,"4 mm safety socket, vertical, black",TestBoard:CalTest_CT3151V1_Vertical,Cal Test CT3151V1-0,fit,J2
+1,"4 mm safety socket, vertical, red",TestBoard:CalTest_CT3151V1_Vertical,Cal Test CT3151V1-2,fit,J1
+2,"4 mm safety socket, vertical, yellow",TestBoard:CalTest_CT3151V1_Vertical,Cal Test CT3151V1-4,fit,J4 J7
+2,"4 mm safety socket, vertical, green",TestBoard:CalTest_CT3151V1_Vertical,Cal Test CT3151V1-5,fit,J20 J21
+1,"4 mm safety socket, vertical, blue",TestBoard:CalTest_CT3151V1_Vertical,Cal Test CT3151V1-6,fit,J3
+2,"4 mm safety socket, vertical, grey",TestBoard:CalTest_CT3151V1_Vertical,Cal Test CT3151V1-8,fit,J5 J6
+4,Header 2x3 (series R),Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,2 x 3 pin header 2.54 mm + 1 shunt,fit,JA2 JB2 JC2 JD2
+4,Header 1x3 (output select),Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,1 x 3 pin header 2.54 mm + 1 shunt,fit,J16 J17 J18 J19
+1,Header 1x2 (50 ohm termination),Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,1 x 2 pin header 2.54 mm + 1 shunt,fit,J15
+4,Socket 1x2 (user Rg),Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical,1 x 2 socket strip 2.54 mm,fit,JA1 JB1 JC1 JD1
+1,"Battery header, 3 way",Connector_Molex:Molex_KK-254_AE-6410-03A_1x03_P2.54mm_Vertical,Molex 22-27-2031,fit,J8
+20,Test loop,TestPoint:TestPoint_Keystone_5000-5004_Miniature,Keystone 5000 (red),fit,TP1 TP2 TPA1 TPA2 TPA3 TPA4 TPB1 TPB2 TPB3 TPB4 TPC1 TPC2 TPC3 TPC4 TPD1 TPD2 TPD3 TPD4 TPQ1 TPQ2
+3,"Test loop, 0 V",TestPoint:TestPoint_Keystone_5000-5004_Miniature,Keystone 5001 (black),fit,TP3 TP4 TP5
+4,100R 0.1%,Resistor_SMD:R_1206_3216Metric,1206 thin film 0.1 % (for example Panasonic ERA-8AEB),fit,RA4 RB4 RC4 RD4
+4,100k 0.1%,Resistor_SMD:R_1206_3216Metric,1206 thin film 0.1 % (for example Panasonic ERA-8AEB),fit,RA11 RB11 RC11 RD11
+4,10R 0.1%,Resistor_SMD:R_1206_3216Metric,1206 thin film 0.1 % (for example Panasonic ERA-8AEB),fit,RA6 RB6 RC6 RD6
+1,10k,Resistor_SMD:R_1206_3216Metric,1206 1 %,fit,R1
+16,10k 0.1%,Resistor_SMD:R_1206_3216Metric,1206 thin film 0.1 % (for example Panasonic ERA-8AEB),fit,RA1 RA2 RA5 RA7 RB1 RB2 RB5 RB7 RC1 RC2 RC5 RC7 RD1 RD2 RD5 RD7
+6,1M 0.1%,Resistor_SMD:R_1206_3216Metric,1206 thin film 0.1 % (for example Panasonic ERA-8AEB),fit,RA12 RB12 RC12 RD12 RP15 RP25
+4,1k 0.1%,Resistor_SMD:R_1206_3216Metric,1206 thin film 0.1 % (for example Panasonic ERA-8AEB),fit,RA10 RB10 RC10 RD10
+4,1k1 0.1%,Resistor_SMD:R_1206_3216Metric,1206 thin film 0.1 % (for example Panasonic ERA-8AEB),fit,RA3 RB3 RC3 RD3
+2,220k 0.1%,Resistor_SMD:R_1206_3216Metric,1206 thin film 0.1 % (for example Panasonic ERA-8AEB),fit,RP11 RP21
+4,2k2 0.1%,Resistor_SMD:R_1206_3216Metric,1206 thin film 0.1 % (for example Panasonic ERA-8AEB),fit,RA9 RB9 RC9 RD9
+2,330k 0.1%,Resistor_SMD:R_1206_3216Metric,1206 thin film 0.1 % (for example Panasonic ERA-8AEB),fit,RP12 RP22
+2,470k 0.1%,Resistor_SMD:R_1206_3216Metric,1206 thin film 0.1 % (for example Panasonic ERA-8AEB),fit,RP13 RP23
+4,47R,Resistor_SMD:R_1206_3216Metric,1206 1 %,fit,R3 R4 R5 R6
+1,49R9,Resistor_SMD:R_1206_3216Metric,1206 1 %,fit,R2
+4,4k7 0.1%,Resistor_SMD:R_1206_3216Metric,1206 thin film 0.1 % (for example Panasonic ERA-8AEB),fit,RA8 RB8 RC8 RD8
+2,680k 0.1%,Resistor_SMD:R_1206_3216Metric,1206 thin film 0.1 % (for example Panasonic ERA-8AEB),fit,RP14 RP24
+2,100n,Capacitor_SMD:C_1206_3216Metric,"1206 X7R, 16 V or more",fit,C7 C8
+2,100n C0G,Capacitor_SMD:C_1206_3216Metric,1206 C0G,fit,C1 C3
+2,10u X7R,Capacitor_SMD:C_1206_3216Metric,"1206 X7R, 16 V or more",fit,C2 C4
+8,4u7 X7R,Capacitor_SMD:C_1206_3216Metric,"1206 X7R, 16 V or more",fit,CA1 CA2 CB1 CB2 CC1 CC2 CD1 CD2
+2,DNP,Capacitor_SMD:C_1206_3216Metric,"1206 X7R, 16 V or more",do not fit,CQ1 CQ2
+2,47u 16V,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,"47u 16 V radial, 6.3 mm, 2.5 mm pitch",fit,C5 C6
+2,SS14,Diode_SMD:D_SMA,"SS14 Schottky, SMA",fit,D1 D2
+1,Power LED,LED_THT:LED_D3.0mm,"3 mm LED, low current",fit,D3
