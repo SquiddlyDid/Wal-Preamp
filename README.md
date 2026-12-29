@@ -60,7 +60,7 @@ The work runs in these steps. The status of each is given in brackets.
 
 ## Changes
 
-- **29 December 2026:** repository moved to this account; the earlier copy has been removed. Added the KiCad schematic source files, the MEC pot pin maps and the solderable-breadboard drawings. Later the same day: added the interim analysis, a picture of the bare solderable breadboard, the test-gear designs and a 3D view of the clone boards. Purpose and approach added.
+- **29 December 2026:** added the KiCad schematic source files, the MEC pot pin maps and the solderable-breadboard drawings. Later the same day: added the interim analysis, a picture of the bare solderable breadboard, the test-gear designs and a 3D view of the clone boards. Purpose and approach added.
 - **11 December 2026:** status updated after the breadboard was powered and measured. `measurements/` added. KiCad schematic replaced with draft v0.6. Resistor plan added to `parts/`. The comparison of component values moved from the top level into `schematics/`.
 - **30 November 2026:** breadboard files brought to v3, with every wire numbered, and a tick sheet and photo added.
 - **26 November 2026:** first upload.
