@@ -2,6 +2,28 @@
 
 Schematics, a breadboard build, measurements of that build and a parts list for the two-board Wal Mk II bass preamp, traced from a 2007 instrument. Shared for repair and study.
 
+## Purpose
+
+The goal is to enable any owner of a Wal bass to repair a Wal preamp, either themselves or by employing a qualified electronics engineer.
+
+The ultimate goal is to publish in full (schematics, PCB layout, Gerber files and test data) a drop-in replacement for the TAB1043, the quad op-amp the preamp is built round, which is long obsolete and in short supply.
+
+## Approach
+
+The work runs in these steps. The status of each is given in brackets.
+
+1. **Trace the original.** Ring out both boards of an original preamp and draw the schematic. (Done.)
+2. **Characterise the TAB1043 on paper.** Collect what the handbook says about the chip and work out how the Wal biases it. (Done.)
+3. **Build it on breadboard.** Build the traced circuit on breadboard and measure each stage against the calculations. (Done; see `measurements/`.)
+4. **Build a clone.** Make a copy of the two boards to use as a test bed. (Boards designed, not yet built.)
+5. **Verify the schematic.** Measure the breadboard and the clone against the original preamp. If all three agree, the trace is right. (To do.)
+6. **Measure the TAB1043.** Measure original chips on the test board: bandwidth, slew rate, input range, supply current and noise, at the bias settings the Wal uses. (Test board designed, not yet built.)
+7. **Record a Wal pickup.** Record the signal on each string lead of the pickups while a bass is played, using the capture adapter. (Adapter designed, not yet built.)
+8. **Design the candidates.** Design a number of drop-in replacements for the TAB1043: modern op-amps on small carrier boards, and a discrete design. (In progress.)
+9. **Replay the recording.** Play the pickup recording back into the clone preamp through the replay adapter, so every candidate is given exactly the same performance. (To do.)
+10. **Measure every candidate the same way.** Each candidate goes through the same tests as the original chip, first on the test board and then in the clone preamp: the response of each stage, the supply current, the noise, stability across the working range of the battery, and the output it gives from the replayed recording. The best match is the candidate whose results sit closest to those of original TAB1043s in the same sockets. (To do.)
+11. **Publish.** Publish the resulting drop-in design in full, with its schematics, PCB layout, Gerber files and test data. (To do.)
+
 **Status, 29 December 2026:** work in progress. Both boards have been traced and rung out with a meter. The two-breadboard version has been built, powered and measured with an audio analyser on 1 and 4 December. Each stage measured agrees with the figure calculated from the trace, mostly within 0.5 dB up to about 5 kHz. One figure differs: the bridge filter's low-end lift measures about +4 dB at 35 Hz against +5.9 dB calculated, and the cause is still to be checked. The measurements are of a breadboard copy fitted with new-old-stock TAB1043s, not of the original preamp, which has not been swept. They check the calculations. They do not confirm the trace. A soldered copy of the same circuit on solderable breadboard has since been assembled; it has not yet been powered or measured.
 
 ## Contents
@@ -35,7 +57,7 @@ Schematics, a breadboard build, measurements of that build and a parts list for 
 
 ## Changes
 
-- **29 December 2026:** repository moved to this account; the earlier copy has been removed. Added the KiCad schematic source files, the MEC pot pin maps and the solderable-breadboard drawings. Later the same day: added the interim analysis, a picture of the bare solderable breadboard, the test-gear designs and a 3D view of the clone boards.
+- **29 December 2026:** repository moved to this account; the earlier copy has been removed. Added the KiCad schematic source files, the MEC pot pin maps and the solderable-breadboard drawings. Later the same day: added the interim analysis, a picture of the bare solderable breadboard, the test-gear designs and a 3D view of the clone boards. Purpose and approach added.
 - **11 December 2026:** status updated after the breadboard was powered and measured. `measurements/` added. KiCad schematic replaced with draft v0.6. Resistor plan added to `parts/`. The comparison of component values moved from the top level into `schematics/`.
 - **30 November 2026:** breadboard files brought to v3, with every wire numbered, and a tick sheet and photo added.
 - **26 November 2026:** first upload.
