@@ -1,0 +1,18 @@
+Qty,References,Value,KiCad footprint,Suggested part,Mouser number,Note
+2,"C1, C2",47u 25V,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,"Panasonic EEU-FR1H470, 47 uF 50 V, 6.3 x 11.2 mm, 2.5 mm pitch",,
+6,"C3, C4, C5, C6, C7, C8",100n,Capacitor_SMD:C_1206_3216Metric,"1206 X7R 50 V, e.g. KEMET C1206C104K5RACTU",,
+12,"C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20",100n C0G,Capacitor_SMD:C_1206_3216Metric,"1206 C0G/NP0 50 V, Murata GRM31C5C1H104JA01L",,
+2,"D1, D2",SS14,Diode_SMD:D_SMA,"Vishay SS14-E3/61T, Schottky 1 A 40 V, SMA",,
+2,"H1, H2",M3,MountingHole:MountingHole_3.2mm_M3,M3 mounting hole,,
+1,J1,From neck pickup plug,Connector_Molex:Molex_KK-254_AE-6410-06A_1x06_P2.54mm_Vertical,"Molex KK 254 6-way header, vertical, friction lock 22-23-2061",,
+1,J2,From bridge pickup plug,Connector_Molex:Molex_KK-254_AE-6410-06A_1x06_P2.54mm_Vertical,"Molex KK 254 6-way header, vertical, friction lock 22-23-2061",,
+1,J3,"To neck preamp (Board A, J1)",Connector_Molex:Molex_KK-254_AE-6410-06A_1x06_P2.54mm_Vertical,"Molex KK 254 6-way header, vertical, friction lock 22-23-2061",,
+1,J4,"To bridge preamp (Board B, J2)",Connector_Molex:Molex_KK-254_AE-6410-06A_1x06_P2.54mm_Vertical,"Molex KK 254 6-way header, vertical, friction lock 22-23-2061",,
+2,"J5, J9","D-sub 25 socket, Tascam analogue pin-out (J5 ch 1-8, J9 ch 9-10)",Connector_Dsub:DSUB-25_Female_Horizontal_P2.77x2.84mm_EdgePinOffset7.70mm_Housed_MountingHolesOffset9.12mm,"NorComp 182-025-213R531: .318 in (8.08 mm) right-angle socket, 4-40 flush inserts and board locks",636-182-025-213R531,"Alternatives on the same footprint: Kycon K22X-B25S-N, MH Connectors MHDR-25FNS-A1. Pin holes 1.2 mm, as NorComp recommends (1.19 mm)"
+1,J8,"Power: +9 V, 0 V, -9 V (two 9 V batteries)",Connector_Molex:Molex_KK-254_AE-6410-03A_1x03_P2.54mm_Vertical,"Molex KK 254 3-way header, vertical, friction lock 22-23-2031",,
+12,"R1, R7, R13, R19, R25, R31, R37, R43, R49, R55, R61, R65",10k,Resistor_SMD:R_1206_3216Metric,"1206 1 %, Yageo RC1206FR-0710KL",,Gain set (Rf). For 0 dB fit a 0R link instead
+12,"R2, R8, R14, R20, R26, R32, R38, R44, R50, R56, R62, R66",1k1,Resistor_SMD:R_1206_3216Metric,"1206 1 %, Yageo RC1206FR-071K1L",,Gain set (Rg). For 0 dB leave off
+12,"R3, R9, R15, R21, R27, R33, R39, R45, R51, R57, R63, R67",10M,Resistor_SMD:R_1206_3216Metric,"1206 1 %, Yageo RC1206FR-0710ML",,
+12,"R4, R10, R16, R22, R28, R34, R40, R46, R52, R58, R64, R68",1k,Resistor_SMD:R_1206_3216Metric,"1206 1 %, Yageo RC1206FR-071KL",,
+20,"R5, R6, R11, R12, R17, R18, R23, R24, R29, R30, R35, R36, R41, R42, R47, R48, R53, R54, R59, R60",47R,Resistor_SMD:R_1206_3216Metric,"1206 1 %, Yageo RC1206FR-0747RL",,
+3,"U1, U2, U3",OPA1644AID,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,Texas Instruments OPA1644AID,595-OPA1644AID,OPA1679IDR is pin-compatible
