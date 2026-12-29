@@ -1,0 +1,315 @@
+(kicad_sch (version 20230121) (generator eeschema)
+  (uuid 58390ce1-4512-4232-a9ab-00e1bff48698)
+  (paper "A3")
+  (title_block (title "Wal Mk II 2007 preamp - reconstruction") (date "2026-12-11") (rev "0.6 draft")
+    (comment 1 "Top level: Board A (neck/transformer) and Board B (bridge)") (comment 2 "Both boards rung out 20 Nov 2026"))
+  (lib_symbols)
+(text "Wal Mk II (2007, 4-string) preamp - reconstructed schematic, DRAFT v0.6"
+    (at 20 25 0)
+    (effects
+      (font
+        (size 3.5 3.5)
+        bold
+      )
+      (justify left bottom)
+    )
+    (uuid 35a58ad8-46cb-41ed-93e6-b25e00f489c3)
+  )
+(text "DRAFT v0.6 (11 Dec 2026) - BOTH BOARDS RUNG OUT (fretted Mk II, chip out, 19-20 Nov): every Board A connection on this sheet was traced with the meter. Board B was rung out on 20 Nov: both sheets now follow the traced boards."
+    (at 20 34 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid 01c14991-4c44-4507-a57d-db0db7b5e4bc)
+  )
+(text "Values: every resistor and capacitor read on the fretted Mk II boards (Placement map sheet); A-numbers in each part's Notes. Ring-out log: 00 Working files / Reconciliation workbook, Ring-out sheet."
+    (at 20 37.2 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid 232b2624-31fc-46fb-8a53-7c2ef4ca396a)
+  )
+(text "Every part has hidden fields Status / Recon_ID / Notes. Status RUNG OUT = traced on the board; OPEN / CONFLICT = still to check."
+    (at 20 40.400000000000006 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid 606d611c-757b-4eb3-97c4-3d15932b9848)
+  )
+(text "Power: single 9V battery. The output jack switches battery + (6-way pin 5 -> jack -> 6-way pin 6 = +9V). GND = battery negative. REF = junction of two 4.7u caps in series across the supply (Board A) with a 220k/220k divider on Board B. TAB1043: V+ pin 4, V- pin 12, BIAS1 pin 16 (amp A), BIAS2 pin 8 (amps B,C,D)."
+    (at 20 43.60000000000001 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid c7c2092a-e4ac-46a8-a2b7-8aca4cf96977)
+  )
+(text "Net-label style draft: every pin has a stub + label, so connectivity is exact and ERC-clean; tidy into drawn wiring later."
+    (at 20 46.80000000000001 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid 87d7ef9b-4b5d-4f40-8ce6-3a66a3939a66)
+  )
+(text ""
+    (at 20 50.000000000000014 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid 82afb882-7057-4ff2-b8aa-b9a6089ef7c1)
+  )
+(text "Signal flow (both boards rung out, 19-20 Nov 2026):"
+    (at 20 53.20000000000002 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid fd2cc6ad-27af-4ac1-a558-297e03e263a0)
+  )
+(text "  neck pickup -> J1 -> 220k||470p sum -> 22n || H104 -> Q1/Q2 + U1C (NECK_PRE) -> neck Sallen-Key LPF U1D -> 47k -> NECK_OUT -> blend rear gang (Board B)"
+    (at 20 56.40000000000002 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid c14ddadb-f6c3-4e92-8484-e694c2589fb0)
+  )
+(text "  bridge pickup -> J2 -> 220k||470p sum -> 22n || H104 -> Q3/Q4 + U2C (BRIDGE_PRE) -> bridge Sallen-Key LPF U2D -> 47k -> blend front gang"
+    (at 20 59.60000000000002 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid a7975276-b381-4aa0-885e-befeea2be706)
+  )
+(text "  blend wipers -> 2x 47k -> VOL_TOP (passive mix) <- pick attack (NECK_PRE -> 4.7k -> HPF U1B -> gain U1A -> 1n -> 1M, shorted by volume pull)"
+    (at 20 62.800000000000026 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid 91f15056-80ae-40a5-b680-fa87581f6d4e)
+  )
+(text "  volume RV3 (Board A) -> VOL_WIPER -> 47k -> output stage U2A (gain -H504/47k) -> 1k -> T1_F2; T1 S2 + screen on REF; S1/F1 and S/F to the 6-way (jack / XLR)."
+    (at 20 66.00000000000003 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid eef4d23b-bc7d-4417-9400-2fae48752556)
+  )
+(text "  REF = 220k/220k divider -> U2B buffer (Board B), smoothed by 2x 4.7u (Board A). Bias: U1 470k/470k; U2 330k (pin 16, amp A) / 470k (pin 8)."
+    (at 20 69.20000000000003 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid bd0997ab-93d5-43f4-af75-81d906ce76ce)
+  )
+(text ""
+    (at 20 72.40000000000003 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid d73ad648-a9da-47cc-9682-20b80c6fa32b)
+  )
+(text "Inter-board nets (global labels): VOL_TOP, VOL_WIPER, T1_F2, NECK_OUT plus +9V, GND, REF on the 7-way harness J3 (Board A) / J4 (Board B)."
+    (at 20 75.60000000000004 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid 9c0dafa2-8e26-44cd-ad36-805df6599cfb)
+  )
+(text "v0.6 (11 Dec): drawing brought up to date with the changes made on 3 Dec. SW3 pin connections and the pins used on trimmers R9-R12 and pot RV4 updated; D1-D3 and SW4 marked not on board. No value changed."
+    (at 20 94.8 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid 7d2c1f4e-3a5b-4c86-9e10-5b6f0a7d1c22)
+  )
+(text "v0.5 (20 Nov): Board B rung out. Changes vs v0.4: U2 sections A = output stage, B = REF buffer (confirmed), C = input, D = filter; blend is passive into VOL_TOP"
+    (at 20 78.80000000000004 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid 962f057f-19e6-47da-8966-34b234fca2c6)
+  )
+(text "  (no summing amp; SUM_IN / MASTER_OUT gone); R57 47k = output-stage input from VOL_WIPER; R11 H504 + C36 220p = output-stage feedback; R39 1k to T1_F2;"
+    (at 20 82.00000000000004 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid f98474e3-6a84-4a75-9cdd-fd77d45ea201)
+  )
+(text "  U2 bias swapped to R54 330k on pin 16, R55 470k on pin 8; harness colours recorded; bridge filter switch traced (both 2.2k shorted when pushed)."
+    (at 20 85.20000000000005 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid f8ea3ec9-cf55-4873-8cf6-f0bf989eff48)
+  )
+(text "Open: H104 / H204 / H504 settings; powered survey (DC, battery current, T1 turns ratio); jack/XLR wiring beyond the 6-way."
+    (at 20 88.40000000000005 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid e3751a4e-a9da-4817-a8e6-10328b28650d)
+  )
+(text "Library: project library Wal.kicad_sym (TAB1043 with true DP16 pinout, OEP_A262A5E 7-pin, REF power symbol). Other symbols from KiCad standard libraries."
+    (at 20 91.60000000000005 0)
+    (effects
+      (font
+        (size 1.6 1.6)
+      )
+      (justify left bottom)
+    )
+    (uuid 13f2ffa6-6d5c-4a8a-96ac-521035519903)
+  )
+(sheet
+    (at 20 102.80000000000005)
+    (size 120 30)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid 2ec8e063-a0bc-4f62-a0e7-a22ae10b7849)
+    (property "Sheetname" "Board A"
+      (at 20 102.10000000000005 0)
+      (effects
+        (font
+          (size 1.6 1.6)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "Board_A_Neck.kicad_sch"
+      (at 20 133.40000000000006 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project "Wal_MkII_2007_Preamp"
+        (path "/58390ce1-4512-4232-a9ab-00e1bff48698"
+          (page "2")
+        )
+      )
+    )
+  )
+(text "NECK board (transformer board): neck input, neck filter, pick attack, volume, DI transformer"
+    (at 23 112.80000000000005 0)
+    (effects
+      (font
+        (size 1.4 1.4)
+      )
+      (justify left bottom)
+    )
+    (uuid c5d01bdb-2de2-4ef5-8b8c-c6b747b56309)
+  )
+(sheet
+    (at 160 102.80000000000005)
+    (size 120 30)
+    (fields_autoplaced)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0.0000)
+    )
+    (uuid c8c23bdb-e823-4a9d-815f-61097e99b499)
+    (property "Sheetname" "Board B"
+      (at 160 102.10000000000005 0)
+      (effects
+        (font
+          (size 1.6 1.6)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "Board_B_Bridge.kicad_sch"
+      (at 160 133.40000000000006 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project "Wal_MkII_2007_Preamp"
+        (path "/58390ce1-4512-4232-a9ab-00e1bff48698"
+          (page "3")
+        )
+      )
+    )
+  )
+(text "BRIDGE board: bridge input, bridge filter, blend, master gain, REF generator"
+    (at 163 112.80000000000005 0)
+    (effects
+      (font
+        (size 1.4 1.4)
+      )
+      (justify left bottom)
+    )
+    (uuid 141928b0-ddea-4dd7-b51b-951e14ab1fda)
+  )
+  (sheet_instances (path "/" (page "1")))
+)

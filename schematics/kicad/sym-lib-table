@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "Wal")(type "KiCad")(uri "${KIPRJMOD}/Wal.kicad_sym")(options "")(descr "Wal preamp project symbols"))
+)
