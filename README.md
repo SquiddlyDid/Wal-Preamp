@@ -8,6 +8,8 @@ The goal is to enable any owner of a Wal bass to repair a Wal preamp, either the
 
 The ultimate goal is to publish in full (schematics, PCB layout, Gerber files and test data) a drop-in replacement for the TAB1043, the quad op-amp the preamp is built round, which is long obsolete and in short supply.
 
+The PCB layout and Gerber files of the preamp clone are not published, because copying the preamp is not the goal of this work: the clone is only a test bed. The PCB layout and Gerber files of the final drop-in replacement for the TAB1043 will be published.
+
 ## Approach
 
 The work runs in these steps. The status of each is given in brackets.
@@ -42,7 +44,8 @@ The work runs in these steps. The status of each is given in brackets.
 - Reference designators (R1, C1 and so on) follow the KiCad schematic, draft v0.6. The one-sheet drawing uses placement-map numbers (A1, B1 and so on) instead.
 - The KiCad schematic is draft v0.6 of 11 December. It differs from draft v0.5 of 20 November in two places: how the pins of the volume push/pull switch are connected, and which pins of the four trimmers and the bridge filter pot are used. No component value has changed, and no other connection. The one-sheet drawing does not show those pins and is unchanged.
 - The files in `schematics/kicad/` are the schematic only: the three sheets, the project symbols and a project file. They open in the schematic editor of KiCad 7 or later. The footprint names in the symbols refer to a library that is not published.
-- PCB layout files and Gerber files are not published. `test-gear/preamp-clone/` holds a 3D view of the two-board copy of the preamp, and nothing else. Those boards have not been built or tested yet. They exist solely to help develop a drop-in replacement for the TAB1043 and are not for commercial sale.
+- The PCB layout and Gerber files of the preamp clone are not published, because copying the preamp is not the goal of this work. `test-gear/preamp-clone/` holds a 3D view of the two clone boards, and nothing else. Those boards have not been built or tested yet. They exist solely to help develop a drop-in replacement for the TAB1043 and are not for commercial sale.
+- The PCB layout and Gerber files of the final drop-in replacement for the TAB1043 will be published in full once the design is chosen and tested.
 - "Fretted" and "fretless" in the drawing notes are the two instruments studied. Folder names in those notes, such as "00 Working files", are working files that are not in this repository.
 - The breadboard build has no transformer, and it was built and measured with fixed resistors and wire links in place of the pots and switches. Its parts list differs from the main one, and the build sheet says where.
 - Hole names in the breadboard files follow an 830-point breadboard printed 63 to 1 from left to right, with row a at the top. Wire numbers (W1, W2 and so on) are the same in the diagrams, the build sheet and the wiring list, and each board has its own set.
