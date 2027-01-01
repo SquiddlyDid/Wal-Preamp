@@ -2,6 +2,16 @@
 
 Schematics, a breadboard build, measurements of that build and a parts list for the two-board Wal Mk II bass preamp, traced from a 2007 instrument. Shared for repair and study.
 
+## See the two boards in 3D
+
+Click a board to open it in your browser. Turn it round, and lift the parts off by type or, for resistors and capacitors, by value. It works on a phone too.
+
+| [Board A, neck](https://squiddlydid.github.io/Wal-Preamp/3d-view/board-a.html) | [Board B, bridge](https://squiddlydid.github.io/Wal-Preamp/3d-view/board-b.html) |
+|---|---|
+| [![Board A in 3D](3d-view/board-a.png)](https://squiddlydid.github.io/Wal-Preamp/3d-view/board-a.html) | [![Board B in 3D](3d-view/board-b.png)](https://squiddlydid.github.io/Wal-Preamp/3d-view/board-b.html) |
+
+These show the design of a copy of the preamp, meant only as a test bed. It has not been built yet and is not for sale. Tracks and part numbers are left out.
+
 ## Purpose
 
 The goal is to enable any owner of a Wal bass to repair a Wal preamp, either themselves or by employing a qualified electronics engineer.
@@ -34,6 +44,7 @@ The work runs in these steps. The status of each is given in brackets.
 |---|---|
 | `schematics/` | The KiCad schematic, draft v0.6 (three sheets), the same circuit drawn on one sheet (PDF and PNG), a comparison of the traced component values with the Kinkh and Dario schematics, and the KiCad schematic source files in `schematics/kicad/` |
 | `breadboard/` | Build sheet v3 for a two-breadboard version, the wiring diagram for each board with every wire numbered (PDF and PNG), the wiring list (CSV) and a photo of the two boards as built. In `breadboard/solderable/`, top and underside drawings and a wiring list (CSV) of the same circuit on solderable breadboard, corrected on 31 December 2026, and a picture of the bare board |
+| `3d-view/` | Interactive 3D models of the two clone boards, revision B, one web page each, with a picture of each board |
 | `measurements/` | Five charts of the breadboard build measured against the calculations, with a note on how they were made and what they do not show |
 | `analysis/` | An interim analysis of how the preamp works (v4, 6 December 2026): the circuit stage by stage, what was calculated and what the breadboard measured |
 | `test-gear/` | Schematics, parts lists and 3D views of three test boards: a TAB1043 test board and a pair of adapters for recording and replaying the pickup signals. Also a 3D view of the two-board copy of the preamp. None of these has been built or tested yet |
@@ -44,7 +55,7 @@ The work runs in these steps. The status of each is given in brackets.
 - Reference designators (R1, C1 and so on) follow the KiCad schematic, draft v0.6. The one-sheet drawing uses placement-map numbers (A1, B1 and so on) instead.
 - The KiCad schematic is draft v0.6 of 11 December. It differs from draft v0.5 of 20 November in two places: how the pins of the volume push/pull switch are connected, and which pins of the four trimmers and the bridge filter pot are used. No component value has changed, and no other connection. The one-sheet drawing does not show those pins and is unchanged.
 - The files in `schematics/kicad/` are the schematic only: the three sheets, the project symbols and a project file. They open in the schematic editor of KiCad 7 or later. The footprint names in the symbols refer to a library that is not published.
-- The PCB layout and Gerber files of the preamp clone are not published, because copying the preamp is not the goal of this work. `test-gear/preamp-clone/` holds a 3D view of the two clone boards, and nothing else. Those boards have not been built or tested yet. They exist solely to help develop a drop-in replacement for the TAB1043 and are not for commercial sale.
+- The PCB layout and Gerber files of the preamp clone are not published, because copying the preamp is not the goal of this work. `test-gear/preamp-clone/` holds a picture of the two clone boards, and `3d-view/` holds the interactive 3D models. The models show the board outline, the holes and pads and the parts, in simplified shapes; they contain no tracks. Those boards have not been built or tested yet. They exist solely to help develop a drop-in replacement for the TAB1043 and are not for commercial sale.
 - The PCB layout and Gerber files of the final drop-in replacement for the TAB1043 will be published in full once the design is chosen and tested.
 - "Fretted" and "fretless" in the drawing notes are the two instruments studied. Folder names in those notes, such as "00 Working files", are working files that are not in this repository.
 - The breadboard build has no transformer, and it was built and measured with fixed resistors and wire links in place of the pots and switches. Its parts list differs from the main one, and the build sheet says where.
@@ -63,6 +74,7 @@ The work runs in these steps. The status of each is given in brackets.
 
 ## Changes
 
+- **1 January 2027:** interactive 3D models of the two clone boards added in `3d-view/`.
 - **31 December 2026:** solderable-breadboard drawings corrected and a wiring list added. The drawings of 29 December had both chips the wrong way round and have been removed. Notes added on mirrored boards and on a filter pot in the build sheet that is not suitable.
 - **29 December 2026:** added the KiCad schematic source files, the MEC pot pin maps and the solderable-breadboard drawings. Later the same day: added the interim analysis, a picture of the bare solderable breadboard, the test-gear designs and a 3D view of the clone boards. Purpose and approach added.
 - **11 December 2026:** status updated after the breadboard was powered and measured. `measurements/` added. KiCad schematic replaced with draft v0.6. Resistor plan added to `parts/`. The comparison of component values moved from the top level into `schematics/`.
